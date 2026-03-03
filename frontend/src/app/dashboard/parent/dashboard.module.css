@@ -1,0 +1,47 @@
+/* 1. คลาสเดิมของคุณสำหรับจัด Layout */
+.dashboardContainer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+
+/* ‼️‼️ 2. เพิ่มคลาสธีม (คัดลอกจากที่เคยทำสำเร็จ) ‼️‼️ */
+
+/* -- สำหรับหัวข้อ และ Spinner (สี Teal) -- */
+.textThemePrimary {
+  color: #1abc9c !important; /* !important เพื่อชนะ Bootstrap */
+}
+
+/* -- สำหรับปุ่ม "Add Kid" (สีเหลือง) -- */
+.btnThemeAccent {
+  --bs-btn-color: #495057; 
+  --bs-btn-bg: #ffc107;
+  --bs-btn-border-color: #ffc107;
+  --bs-btn-hover-color: #495057;
+  --bs-btn-hover-bg: #ffca2c;
+  --bs-btn-hover-border-color: #ffc720;
+  
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+}
+.btnThemeAccent:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+/* -- สำหรับปุ่ม "View Content" (ขอบสี Teal) -- */
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c; /* สี Teal */
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff; /* text-white ตอน hover */
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}

@@ -1,0 +1,77 @@
+/* 1. คลาสเดิมของคุณสำหรับจัด Layout */
+.registerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.registerCard {
+  width: 100%;
+  max-width: 480px;
+  border: none;
+  border-radius: 0.5rem; /* ใช้ค่าขอบมนที่เราต้องการ */
+}
+
+
+/* ‼️‼️ 2. คลาสใหม่ที่เราจะ "บังคับใช้" ธีม ‼️‼️ */
+
+/* -- สำหรับหัวข้อ "Create an Account" (สี Teal) -- */
+.textThemePrimary {
+  color: #1abc9c !important; /* !important เพื่อชนะ Bootstrap */
+}
+
+/* -- สำหรับปุ่ม "Sign Up" (สีเหลือง) -- */
+.btnThemeAccent {
+  /* ... (โค้ดเดิมของ .btnThemeAccent ถูกต้องแล้ว) ... */
+  --bs-btn-color: #495057; 
+  --bs-btn-bg: #ffc107;
+  --bs-btn-border-color: #ffc107;
+  --bs-btn-hover-color: #495057;
+  --bs-btn-hover-bg: #ffca2c;
+  --bs-btn-hover-border-color: #ffc720;
+  
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+}
+.btnThemeAccent:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+/* -- สำหรับปุ่ม "Parent" / "Creator" (แบบ "ไม่ได้" ถูกเลือก) -- */
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c; /* สี Teal */
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff; /* text-white ตอน hover */
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}
+
+
+/* ‼️‼️ 3. คลาสใหม่สำหรับปุ่มที่ "ถูกเลือก" (Active) ‼️‼️ */
+.btnThemePrimaryActive {
+  --theme-primary: #1abc9c;
+  --theme-white: #fff;
+
+  color: var(--theme-white) !important; /* ‼️ ตัวอักษรสีขาว */
+  background-color: var(--theme-primary) !important; /* ‼️ พื้นหลังสี Teal ทึบ */
+  border-color: var(--theme-primary) !important; /* ‼️ ขอบสี Teal */
+}
+
+
+/* -- สำหรับลิงก์ "Login" (สี Teal) -- */
+.themeLink {
+  color: #1abc9c;
+  text-decoration: none;
+}
+.themeLink:hover {
+  color: #15967c; /* เข้มขึ้นเล็กน้อย */
+  text-decoration: underline;
+}

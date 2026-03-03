@@ -1,0 +1,22 @@
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh; /* ทำให้ container สูงเกือบเต็มจอ */
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 450px; /* กำหนดความกว้างสูงสุดของการ์ด */
+  border: none;
+  border-radius: 15px; /* ทำให้ขอบมนขึ้น */
+}
+
+.themeLink {
+  color: #1abc9c;
+  text-decoration: none;
+}
+.themeLink:hover {
+  color: #15967c; /* เข้มขึ้นเล็กน้อย */
+  text-decoration: underline;
+}

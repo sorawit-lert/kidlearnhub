@@ -1,0 +1,44 @@
+/* -- 1. สำหรับ Logo (สี Teal) -- */
+.textThemePrimary {
+  color: #1abc9c !important;
+}
+
+/* -- 2. สำหรับปุ่ม Dashboard (ขอบสี Teal) -- */
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c;
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff;
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}
+
+/* -- 3. สำหรับปุ่ม "Sign Up" (สีเหลือง) -- */
+.btnThemeAccent {
+  --bs-btn-color: #495057; 
+  --bs-btn-bg: #ffc107;
+  --bs-btn-border-color: #ffc107;
+  --bs-btn-hover-color: #495057;
+  --bs-btn-hover-bg: #ffca2c;
+  --bs-btn-hover-border-color: #ffc720;
+  
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+}
+.btnThemeAccent:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+/* -- 4. สำหรับลิงก์ "Login" (สี Teal) -- */
+.themeLink {
+  color: #1abc9c !important;
+}
+.themeLink:hover {
+  color: #15967c !important; /* เข้มขึ้นเล็กน้อย */
+}

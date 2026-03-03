@@ -1,0 +1,77 @@
+/* --- 1. คลาสเดิมของคุณ (Layout) --- */
+.profileContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalBox {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+
+/* ‼️‼️ 2. เพิ่มคลาสธีม (คัดลอกจากที่เคยทำสำเร็จ) ‼️‼️ */
+
+/* -- สี Teal -- */
+.textThemePrimary {
+  color: #1abc9c !important;
+}
+
+/* -- ปุ่ม Accent (สีเหลือง) -- */
+.btnThemeAccent {
+  --bs-btn-color: #495057; 
+  --bs-btn-bg: #ffc107;
+  --bs-btn-border-color: #ffc107;
+  --bs-btn-hover-color: #495057;
+  --bs-btn-hover-bg: #ffca2c;
+  --bs-btn-hover-border-color: #ffc720;
+  
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+}
+.btnThemeAccent:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+/* -- ปุ่ม Outline (ขอบสี Teal) -- */
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c;
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff;
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}
+
+/* -- Checkbox (สี Teal) -- */
+.themeCheckInput:checked {
+  background-color: #1abc9c;
+  border-color: #1abc9c;
+}
+.themeCheckInput:focus {
+  /* ทำให้เงาตอน focus เป็นสี Teal ด้วย */
+  box-shadow: 0 0 0 0.25rem rgba(26, 188, 156, 0.25);
+}

@@ -1,0 +1,23 @@
+/* 1. Layout Container */
+.viewContainer {
+  max-width: 960px; /* 👈 กว้างกว่าฟอร์ม */
+  margin: 0 auto;
+  /* (padding ถูกควบคุมโดย .tsx) */
+}
+
+/* 2. Theme Classes */
+.textThemePrimary {
+  color: #1abc9c !important;
+}
+
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c;
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff;
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}

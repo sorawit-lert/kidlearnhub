@@ -1,0 +1,66 @@
+/* ‼️ 1. เพิ่มคลาสสำหรับจัด Layout ‼️ */
+.dashboardContainer {
+  max-width: 960px; /* 👈 กำหนดความกว้างสูงสุด */
+  margin: 0 auto;   /* 👈 จัดให้อยู่กึ่งกลาง */
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+/* ‼️ 2. คลาสธีม (คัดลอกจากที่เคยทำสำเร็จ) ‼️ */
+
+/* -- สี Teal -- */
+.textThemePrimary {
+  color: #1abc9c !important;
+}
+
+/* -- ปุ่ม Accent (สีเหลือง) -- */
+.btnThemeAccent {
+  --bs-btn-color: #495057; 
+  --bs-btn-bg: #ffc107;
+  --bs-btn-border-color: #ffc107;
+  --bs-btn-hover-color: #495057;
+  --bs-btn-hover-bg: #ffca2c;
+  --bs-btn-hover-border-color: #ffc720;
+  
+  color: var(--bs-btn-color);
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+}
+.btnThemeAccent:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color);
+}
+
+/* -- ปุ่ม Outline (ขอบสี Teal) -- */
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c;
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff;
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}
+
+/* -- Checkbox (สี Teal) -- */
+.themeCheckInput:checked {
+  background-color: #1abc9c;
+  border-color: #1abc9c;
+}
+.themeCheckInput:focus {
+  box-shadow: 0 0 0 0.25rem rgba(26, 188, 156, 0.25);
+}
+
+/* -- ขอบมนสำหรับรูปภาพการ์ด -- */
+.cardImageTop {
+  border-radius: var(--bs-border-radius, 0.5rem) var(--bs-border-radius, 0.5rem) 0 0;
+}
+
+/* -- ช่องค้นหา (Search Input) -- */
+.themeFormControl:focus {
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 0.25rem rgba(26, 188, 156, 0.25);
+}

@@ -1,0 +1,31 @@
+/* 1. Theme Classes (คัดลอกจากที่เคยทำสำเร็จ) */
+
+/* -- สี Teal -- */
+.textThemePrimary {
+  color: #1abc9c !important;
+}
+
+/* -- ปุ่ม Outline (ขอบสี Teal) -- */
+.btnThemePrimaryOutline {
+  --theme-primary: #1abc9c;
+  color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  background-color: transparent;
+}
+.btnThemePrimaryOutline:hover {
+  color: #fff;
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+}
+
+/* 2. Form Control (Input focus สี Teal) */
+.themeFormControl:focus {
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 0.25rem rgba(26, 188, 156, 0.25);
+}
+
+/* 3. ขอบมนสำหรับรูปภาพ Thumbnail */
+.thumbnailImage {
+  border-radius: var(--bs-border-radius, 0.5rem);
+  background-color: #f0f0f0;
+}

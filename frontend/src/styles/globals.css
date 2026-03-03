@@ -1,0 +1,83 @@
+/* src/styles/globals.css */
+
+:root {
+  /* 1. กำหนดชุดสีของเรา */
+  --theme-primary: #1abc9c; /* สีฟ้าอมเขียว (Teal) */
+  --theme-accent: #ffc107;  /* สีเหลือง (Sunny Yellow) */
+  --theme-text: #495057;     /* สีเทาเข้ม (นุ่มนวลกว่าสีดำ) */
+  --theme-bg: #ffffff;
+
+  /* 2. Override ค่าสีหลักของ Bootstrap ด้วยสีของเรา */
+  --bs-primary: var(--theme-primary);
+  --bs-primary-rgb: 26, 188, 156; /* <-- ค่า RGB ของ #1abc9c */
+  --bs-body-color: var(--theme-text);
+  --bs-body-bg: var(--theme-bg);
+
+  /* 3. ทำให้ลิงก์เป็นสีหลักของเรา */
+  --bs-link-color: var(--theme-primary);
+  --bs-link-hover-color: #15967c; /* เข้มขึ้นเล็กน้อย */
+
+  /* 4. ทำให้ขอบมนขึ้นเล็กน้อย ดูทันสมัยและเป็นมิตร */
+  --bs-border-radius: 0.5rem;
+  --bs-border-radius-lg: 0.8rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --theme-text: #f8f9fa;
+    --theme-bg: #212529; /* สีเทา-ดำ สำหรับ Dark Mode */
+
+    --bs-body-color: var(--theme-text);
+    --bs-body-bg: var(--theme-bg);
+  }
+}
+
+/* 5. สร้างคลาสปุ่ม "Accent" (สีเหลือง) ของเราเอง */
+.btn-accent {
+  /* ใช้สีตัวอักษรเป็นสีเทาเข้ม เพื่อให้อ่านง่ายบนพื้นเหลือง */
+  --bs-btn-color: var(--theme-text);
+  --bs-btn-bg: var(--theme-accent);
+  --bs-btn-border-color: var(--theme-accent);
+  --bs-btn-hover-color: var(--theme-text);
+  --bs-btn-hover-bg: #ffca2c; /* สีเหลืองเข้มขึ้นเล็กน้อย */
+  --bs-btn-hover-border-color: #ffc720;
+  --bs-btn-active-color: var(--theme-text);
+  --bs-btn-active-bg: #ffcb3d;
+  --bs-btn-active-border-color: #ffc720;
+}
+
+/* 6. Helper class สำหรับจัดหน้า Hero (หน้า Home) */
+/* (คำนวณความสูง 100% ของจอ - ลบความสูงของ Navbar) */
+/* 72px คือความสูงโดยประมาณของ Navbar (py-3) */
+.hero-vh-100 {
+  min-height: calc(100vh - 72px);
+}
+
+
+/* --- โค้ดเดิมของคุณ --- */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+}
+
+body {
+  color: var(--foreground); /* <-- จะถูก override โดย --bs-body-color */
+  background: var(--background); /* <-- จะถูก override โดย --bs-body-bg */
+  /* ใช้ System Font Stack ที่ทันสมัยและอ่านง่าย */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
